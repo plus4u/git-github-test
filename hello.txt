@@ -1,2 +1,3 @@
 Hello, Git! Nice to meet you.
 Have a great day!
+2단계 실습: 기본 사이클 연습
